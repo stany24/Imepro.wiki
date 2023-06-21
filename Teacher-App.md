@@ -1,1 +1,1 @@
-teacher app
+[[How to use|How to use teacher application]]
