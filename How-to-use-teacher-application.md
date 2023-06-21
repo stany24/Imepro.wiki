@@ -12,5 +12,4 @@ If the screenshots are bigger than the panel some scrollbar appears and you can 
 ## Other interfaces
 [[Individual interface|Individual interface]]: By double clicking on a student in the bottom left tree-view you can open the individual interface.  
 [[Screen share interface|Screen share interface]] : By clicking the the share screen button at the top left.
-## Streamer
 
