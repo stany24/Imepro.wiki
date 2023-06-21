@@ -1,1 +1,1 @@
-Student app
+[[How to use|How to use student application]]
