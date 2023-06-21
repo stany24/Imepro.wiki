@@ -1,2 +1,2 @@
-Choosing IP## 
+## Choosing IP
 At startup the application tries to to determine the IP it should use. If you computer has more than one you will need to choose an IP. you need to select the IP on the same network as your students.
