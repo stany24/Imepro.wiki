@@ -1,0 +1,1 @@
+The focus is a list of application the students can use during a stream.
