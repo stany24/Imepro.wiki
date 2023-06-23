@@ -1,5 +1,6 @@
 Welcome to the Imepro wiki!
-* [[Application for student|Student App]]
-* [[Application for teacher|Teacher App]]
+There are two applications for
+* [[Student|Student App]]
+* [[Teacher|Teacher App]]
 
 This wiki is in construction and is not finished.
